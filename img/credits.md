@@ -159,6 +159,10 @@ Fichiers `img/style_<clé>.jpg`, affichés tels quels dans le bandeau des fiches
 | `style_family.jpg` (Prešov) | [Hlavná ulica. Prešov 20 Slovakia.jpg](https://commons.wikimedia.org/wiki/File:Hlavn%C3%A1_ulica._Pre%C5%A1ov_20_Slovakia.jpg) | à compléter | à compléter |
 | `style_games.jpg` (Kronika) | [Devin Hrad Panorama.jpg](https://commons.wikimedia.org/wiki/File:Devin_Hrad_Panorama.jpg) | à compléter | à compléter |
 
+## Captures du jeu
+
+`jeux/rally-*.jpg` (fiche `99_Credits_02_zajko-rally.md`) : captures d'écran de Zajko Rally, le jeu du dépôt Slovingo-sk-fr-friends (`web-games/zajko-rally/`).
+
 ## Auteurs qui demandent à être prévenus
 
 Une politesse demandée sur la page Commons (pas une condition de la licence) : un petit message sur la page de discussion Commons de l'auteur suffit.
