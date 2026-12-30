@@ -163,6 +163,8 @@ Fichiers `img/style_<clé>.jpg`, affichés tels quels dans le bandeau des fiches
 
 `jeux/rally-*.jpg` (fiche `99_Credits_02_zajko-rally.md`) : captures d'écran de Zajko Rally, le jeu du dépôt Slovingo-sk-fr-friends (`web-games/zajko-rally/`).
 
+`jeux/vylet-*.jpg` (fiche `99_Credits_03_zajko-na-vylete.md`) : captures d'écran de Zajko na výlete, dans le même dépôt (`web-games/zajko-vylet/`). Routes et maisons d'après © les contributeurs OpenStreetMap.
+
 ## Auteurs qui demandent à être prévenus
 
 Une politesse demandée sur la page Commons (pas une condition de la licence) : un petit message sur la page de discussion Commons de l'auteur suffit.
